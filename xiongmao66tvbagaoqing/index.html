@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>熊猫66tv_熊猫66tv高清影视_熊猫66tv品牌在线</title>
+<meta name="description" content="熊猫66tv品牌官方网站，专注高清影视内容聚合与在线观看体验，提供多端流畅播放、精选片单、专题策划与用户社区，打造轻松友好的影视观看平台。">
+<meta name="keywords" content="熊猫66tv,熊猫66tv高清影视,熊猫66tv品牌在线">
+<link rel="canonical" href="https://www.xiongmao66tv.com/">
+<style>
+  :root{
+    --brand:#1f8a70;
+    --brand-dark:#136b56;
+    --brand-light:#d7f0e8;
+    --accent:#f2a03d;
+    --accent-dark:#c97b1c;
+    --ink:#1c2b2a;
+    --ink-soft:#415653;
+    --line:#dce9e5;
+    --bg:#f5faf8;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 22px rgba(28,43,42,.08);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-dark);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--accent-dark);}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+  h1{font-size:clamp(1.6rem,4vw,2.6rem);}
+  h2{font-size:clamp(1.35rem,2.6vw,1.9rem);}
+  h3{font-size:1.1rem;}
+  p{margin:0 0 1em;}
+  ul{margin:0 0 1em;padding-left:1.2em;}
+  section{padding:clamp(2.2rem,5vw,4rem) 0;}
+  .wrap{width:min(1160px,92%);margin:0 auto;}
+  .skip{position:absolute;left:-999px;top:0;background:var(--brand-dark);color:#fff;padding:.6em 1em;z-index:99;border-radius:0 0 8px 0;}
+  .skip:focus{left:0;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+
+  /* 顶部 */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(245,250,248,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+  .logo{
+    font-weight:800;font-size:1.25rem;color:var(--brand-dark);
+    letter-spacing:.5px;display:flex;align-items:center;gap:.45rem;white-space:nowrap;
+  }
+  .logo .dot{width:.6em;height:.6em;border-radius:50%;background:var(--accent);display:inline-block;}
+  .nav{margin-left:auto;}
+  .nav ul{display:flex;gap:1.15rem;list-style:none;margin:0;padding:0;}
+  .nav a{font-size:.95rem;color:var(--ink-soft);padding:.25rem 0;border-bottom:2px solid transparent;}
+  .nav a:hover,.nav a:focus-visible{border-bottom-color:var(--brand);color:var(--brand-dark);}
+  .menu-toggle{
+    display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+    border-radius:8px;padding:.45rem .8rem;font-size:1rem;cursor:pointer;
+  }
+  .menu-toggle:active{transform:scale(.97);}
+
+  /* Hero */
+  .hero{
+    background:linear-gradient(135deg,#e7f5f0 0%,#d3ece3 55%,#eaf6f2 100%);
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;}
+  .hero h1{color:var(--brand-dark);}
+  .hero .lead{font-size:1.06rem;color:var(--ink-soft);max-width:34em;}
+  .badges{display:flex;flex-wrap:wrap;gap:.55rem;list-style:none;padding:0;margin:0 0 1.2rem;}
+  .badges li{
+    background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:.2rem .8rem;font-size:.86rem;color:var(--brand-dark);
+  }
+  .btn{
+    display:inline-block;border-radius:10px;padding:.66rem 1.35rem;font-weight:600;
+    font-size:.98rem;cursor:pointer;border:1px solid transparent;transition:all .2s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;}
+  .btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);color:#fff;}
+  .btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+  .btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand-dark);}
+  .hero-visual{
+    border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+    border:1px solid var(--line);background:#fff;
+  }
+  .hero-visual img{aspect-ratio:16/11;object-fit:cover;width:100%;}
+
+  /* 通用标题区 */
+  .sec-head{max-width:44em;margin-bottom:1.6rem;}
+  .sec-head .eyebrow{
+    display:inline-block;font-size:.8rem;letter-spacing:.16em;color:var(--accent-dark);
+    font-weight:700;margin-bottom:.35rem;text-transform:uppercase;
+  }
+  .sec-head p{color:var(--ink-soft);margin-bottom:0;}
+
+  /* 卡片网格 */
+  .grid{display:grid;gap:1.3rem;}
+  .grid-3{grid-template-columns:repeat(3,1fr);}
+  .grid-2{grid-template-columns:repeat(2,1fr);}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.35rem;box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 12px 28px rgba(28,43,42,.13);border-color:#bcdcd2;}
+  .card h3{color:var(--brand-dark);margin-bottom:.45rem;}
+  .card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.7rem;}
+  .card .meta{font-size:.82rem;color:#6a807c;}
+
+  /* 影视卡片 */
+  .show-card{overflow:hidden;padding:0;display:flex;flex-direction:column;}
+  .show-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .show-card .body{padding:1.05rem 1.2rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+  .tag{
+    display:inline-block;font-size:.76rem;background:var(--brand-light);color:var(--brand-dark);
+    border-radius:6px;padding:.08rem .55rem;margin-right:.35rem;margin-bottom:.4rem;
+  }
+  .card-actions{display:flex;gap:.6rem;margin-top:auto;padding-top:.7rem;align-items:center;flex-wrap:wrap;}
+  .btn-sm{padding:.34rem .8rem;font-size:.86rem;border-radius:8px;}
+  .like-btn{background:#fff;border:1px solid var(--line);color:var(--ink-soft);cursor:pointer;border-radius:8px;padding:.34rem .7rem;font-size:.86rem;transition:all .2s;}
+  .like-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600;}
+  .fav-btn{background:#fff;border:1px solid var(--line);color:var(--ink-soft);cursor:pointer;border-radius:8px;padding:.34rem .7rem;font-size:.86rem;transition:all .2s;}
+  .fav-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+
+  /* 筛选 */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem;}
+  .chip{
+    background:#fff;border:1px solid var(--line);color:var(--ink-soft);border-radius:999px;
+    padding:.36rem .95rem;font-size:.9rem;cursor:pointer;transition:all .2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+  .empty-tip{color:var(--ink-soft);font-size:.95rem;padding:.6rem 0;}
+
+  /* 搜索 */
+  .search-box{display:flex;gap:.6rem;margin-bottom:1.2rem;max-width:520px;}
+  .search-box input{
+    flex:1;border:1px solid var(--line);border-radius:10px;padding:.6rem .9rem;font-size:.95rem;
+    background:#fff;color:var(--ink);font-family:inherit;
+  }
+  .search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,138,112,.18);}
+
+  /* 数据条 */
+  .stats{background:var(--brand-dark);color:#eaf6f2;border-radius:var(--radius);padding:1.6rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+  .stats b{display:block;font-size:1.7rem;color:#fff;line-height:1.2;}
+  .stats span{font-size:.86rem;opacity:.9;}
+
+  /* FAQ */
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.15rem;font-size:1rem;
+    font-weight:600;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+  }
+  .faq-q:hover{background:#f2faf7;}
+  .faq-q .icon{transition:transform .25s;font-size:1.1rem;color:var(--accent-dark);}
+  .faq-q[aria-expanded="true"] .icon{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;}
+  .faq-a p{color:var(--ink-soft);font-size:.95rem;padding-top:.2rem;padding-bottom:.9rem;margin:0;}
+
+  /* 关于/编辑者 */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;}
+  .author-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;display:flex;gap:1rem;align-items:flex-start;}
+  .author-box img{width:76px;height:76px;border-radius:50%;object-fit:cover;flex:0 0 76px;}
+  .author-box .name{font-weight:700;color:var(--brand-dark);margin-bottom:.25rem;}
+  .link-btn{background:none;border:0;color:var(--brand-dark);font-size:.88rem;cursor:pointer;padding:0;text-decoration:underline;font-family:inherit;}
+
+  /* 订阅/页脚 */
+  footer{background:#123c32;color:#cfe6df;padding:2.6rem 0 1.4rem;}
+  footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+  footer ul{list-style:none;padding:0;margin:0;font-size:.9rem;}
+  footer li{margin-bottom:.4rem;}
+  footer a{color:#cfe6df;}
+  footer a:hover,footer a:focus-visible{color:#fff;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#a8c9c0;}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:all .28s;z-index:200;box-shadow:0 10px 24px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* 回到顶部 */
+  #backTop{
+    position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;display:none;
+    box-shadow:0 8px 20px rgba(28,43,42,.28);z-index:150;
+  }
+  #backTop:hover{background:var(--brand-dark);}
+  #backTop.show{display:block;}
+
+  /* 弹窗 */
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(18,60,50,.55);display:none;align-items:center;justify-content:center;
+    z-index:300;padding:1rem;
+  }
+  .modal-mask.show{display:flex;}
+  .modal{
+    background:#fff;border-radius:var(--radius);max-width:460px;width:100%;padding:1.5rem;
+    box-shadow:0 20px 50px rgba(0,0,0,.3);
+  }
+  .modal h3{color:var(--brand-dark);}
+  .modal p{font-size:.94rem;color:var(--ink-soft);}
+  .modal .close{float:right;background:none;border:0;font-size:1.3rem;cursor:pointer;color:var(--ink-soft);line-height:1;}
+
+  @media (max-width:1024px){
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .hero-grid{grid-template-columns:1fr;}
+    .stats{grid-template-columns:repeat(2,1fr);}
+  }
+  @media (max-width:768px){
+    .menu-toggle{display:block;}
+    .nav{
+      position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+      display:none;padding:.6rem 0;box-shadow:0 10px 18px rgba(28,43,42,.08);
+    }
+    .nav.open{display:block;}
+    .nav ul{flex-direction:column;gap:0;}
+    .nav li{border-bottom:1px solid var(--line);}
+    .nav li:last-child{border-bottom:0;}
+    .nav a{display:block;padding:.85rem 5%;}
+    .header-inner{position:relative;flex-wrap:wrap;}
+    .grid-3,.grid-2,.about-grid{grid-template-columns:1fr;}
+    .stats{grid-template-columns:1fr 1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    .search-box{max-width:100%;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>熊猫66tv</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#shows">精选片单</a></li>
+        <li><a href="#topics">专题策划</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#voices">用户声音</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于熊猫66tv</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <ul class="badges">
+          <li>高清片库</li>
+          <li>多端同步</li>
+          <li>专题策展</li>
+          <li>社区共赏</li>
+        </ul>
+        <h1 id="heroTitle">熊猫66tv：把高清影视的观看体验做得更轻、更稳、更舒服</h1>
+        <p class="lead">熊猫66tv 是一个面向普通影迷的内容聚合品牌站点，围绕高清影视的发现、收藏、讨论与回看做整体设计。我们相信好的观看体验不靠堆砌入口，而是把片单、专题、播放提示和社区讨论串成一条顺畅的路径，让每一次打开都更容易找到想看的节目。</p>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap;">
+          <a class="btn btn-primary" href="#shows">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="熊猫66tv高清影视观看场景示意，客厅大屏与舒适观影环境" loading="lazy" width="900" height="620">
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选片单 -->
+  <section id="shows" aria-labelledby="showsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Curated List</span>
+        <h2 id="showsTitle">熊猫66tv 精选片单：按主题挑片，比漫无目的更好找</h2>
+        <p>片单是熊猫66tv 日常运营的核心栏目。我们按照题材与观看节奏整理内容，方便你在有限时间里快速锁定一部合适的节目。下面的卡片可直接筛选、搜索与收藏，收藏状态会保存在当前浏览会话中。</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="showSearch" placeholder="搜索片单关键词，如：纪录片、悬疑、家庭" aria-label="搜索精选片单">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片单标签筛选">
+        <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="剧情" aria-pressed="false">剧情</button>
+        <button class="chip" data-tag="纪录片" aria-pressed="false">纪录片</button>
+        <button class="chip" data-tag="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-tag="家庭" aria-pressed="false">家庭</button>
+        <button class="chip" data-tag="动画" aria-pressed="false">动画</button>
+      </div>
+
+      <p class="empty-tip" id="emptyTip" hidden>没有匹配的片单，换个关键词试试。</p>
+
+      <div class="grid grid-3" id="showGrid">
+        <article class="card show-card" data-tags="纪录片 家庭" data-title="山海之间的日常纪录片">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=700&q=70" alt="熊猫66tv纪录片片单《山海之间的日常》自然山野画面" loading="lazy" width="700" height="440">
+          <div class="body">
+            <h3>山海之间的日常</h3>
+            <div><span class="tag">纪录片</span><span class="tag">家庭</span></div>
+            <p>以四季为线索记录普通家庭的劳动与团聚，节奏舒缓，适合周末与家人一起收看。</p>
+            <div class="card-actions">
+              <button class="like-btn" data-count="182" aria-pressed="false">👍 <span>182</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+              <a class="btn btn-ghost btn-sm" href="#guide">观看提示</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card show-card" data-tags="悬疑" data-title="雾港来信悬疑剧集">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="熊猫66tv悬疑片单《雾港来信》雨夜港口氛围画面" loading="lazy" width="700" height="440">
+          <div class="body">
+            <h3>雾港来信</h3>
+            <div><span class="tag">悬疑</span></div>
+            <p>一封迟到的信件牵出多年的旧案，叙事层层递进，适合喜欢慢热推理的观众。</p>
+            <div class="card-actions">
+              <button class="like-btn" data-count="264" aria-pressed="false">👍 <span>264</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+              <a class="btn btn-ghost btn-sm" href="#guide">观看提示</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card show-card" data-tags="剧情" data-title="长夜之后都市剧情片">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="熊猫66tv剧情片单《长夜之后》影院银幕光影画面" loading="lazy" width="700" height="440">
+          <div class="body">
+            <h3>长夜之后</h3>
+            <div><span class="tag">剧情</span></div>
+            <p>关于城市里的小人物与重新开始，镜头克制，适合安静地一次看完。</p>
+            <div class="card-actions">
+              <button class="like-btn" data-count="143" aria-pressed="false">👍 <span>143</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+              <a class="btn btn-ghost btn-sm" href="#guide">观看提示</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card show-card" data-tags="动画 家庭" data-title="云端小邮差动画短片集">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=700&q=70" alt="熊猫66tv动画片单《云端小邮差》轻松明亮的插画风格画面" loading="lazy" width="700" height="440">
+          <div class="body">
+            <h3>云端小邮差</h3>
+            <div><span class="tag">动画</span><span class="tag">家庭</span></div>
+            <p>轻快的短篇动画合集，单集时长友好，适合亲子一起观看与讨论。</p>
+            <div class="card-actions">
+              <button class="like-btn" data-count="198" aria-pressed="false">👍 <span>198</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+              <a class="btn btn-ghost btn-sm" href="#guide">观看提示</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card show-card" data-tags="纪录片" data-title="手艺人的一天纪录片">
+          <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=700&q=70" alt="熊猫66tv纪录片片单《手艺人的一天》手工制作细节画面" loading="lazy" width="700" height="440">
+          <div class="body">
+            <h3>手艺人的一天</h3>
+            <div><span class="tag">纪录片</span></div>
+            <p>走进不同工坊，记录手艺人的日与夜，细节丰富，适合细细品味。</p>
+            <div class="card-actions">
+              <button class="like-btn" data-count="121" aria-pressed="false">👍 <span>121</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+              <a class="btn btn-ghost btn-sm" href="#guide">观看提示</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card show-card" data-tags="剧情 悬疑" data-title="回声档案剧情悬疑">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="熊猫66tv剧情悬疑片单《回声档案》夜街灯光氛围画面" loading="lazy" width="700" height="440">
+          <div class="body">
+            <h3>回声档案</h3>
+            <div><span class="tag">剧情</span><span class="tag">悬疑</span></div>
+            <p>旧录音带串起人物命运，故事在现实与记忆之间切换，耐看且有回味。</p>
+            <div class="card-actions">
+              <button class="like-btn" data-count="176" aria-pressed="false">👍 <span>176</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+              <a class="btn btn-ghost btn-sm" href="#guide">观看提示</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题策划 -->
+  <section id="topics" aria-labelledby="topicsTitle" style="background:#eef8f4;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Editorial</span>
+        <h2 id="topicsTitle">专题策划：熊猫66tv 如何组织一周的观看节奏</h2>
+        <p>选片焦虑往往来自“选择太多”。熊猫66tv 的专题策划把内容按使用场景重新打包，比如通勤短看、周末长看、亲子共看与睡前一小时，让观看计划更贴近真实生活。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>通勤短看：20 分钟以内的轻内容</h3>
+          <p>针对地铁与公交场景，专题优先收录单集时长短、情节独立的节目，画面亮度与字幕字号在移动端做了更友好的默认设置，减少频繁调节的麻烦。熊猫66tv 会在专题页标注建议观看时长，帮助你判断是否来得及看完一集。</p>
+          <span class="meta">更新于 2026 年 12 月</span>
+        </article>
+        <article class="card">
+          <h3>周末长看：适合一次沉浸的故事</h3>
+          <p>周末专题偏向完整叙事与高完成度的影像表达，覆盖剧情长片与纪录长片。我们会在专题里给出“是否需要连续观看”的提示，并附上简短的观看前情，避免中途接不上情节。</p>
+          <span class="meta">更新于 2026 年 12 月</span>
+        </article>
+        <article class="card">
+          <h3>亲子共看：节奏温和、讨论友好</h3>
+          <p>亲子专题强调温和的节奏与可讨论的主题，动画与自然纪录片是主力。熊猫66tv 在专题页提供共看后的讨论话题建议，让观看不止于播放结束，而是成为一次轻松的交流。</p>
+          <span class="meta">更新于 2026 年 12 月</span>
+        </article>
+      </div>
+
+      <div class="stats" style="margin-top:1.8rem;">
+        <div><b>6</b><span>片单主题分区</span></div>
+        <div><b>4</b><span>观看场景专题</span></div>
+        <div><b>120+</b><span>精选节目条目</span></div>
+        <div><b>7×24</b><span>内容巡检频次</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观看指南 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Guide</span>
+        <h2 id="guideTitle">观看指南：让熊猫66tv 的高清影视体验更稳定</h2>
+        <p>高清影视对网络与设备都有一定要求。下面这份指南围绕播放前检查、画面与声音设置、收藏与回看习惯三个方面整理，帮助你把体验调到舒服的状态。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>播放前：先确认网络与设备状态</h3>
+          <ul>
+            <li>优先使用稳定的 Wi-Fi 或有线网络，避免在信号边缘尝试高码率播放。</li>
+            <li>关闭后台长时间下载任务，减少带宽争用。</li>
+            <li>浏览器建议保持更新，老旧内核可能影响高清内容加载。</li>
+            <li>移动端观看时保持电量充足，低电量模式可能限制解码性能。</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>画面与声音：按环境微调更舒服</h3>
+          <ul>
+            <li>白天光线强时可适当提高亮度，夜间降低亮度并开启暖色滤镜更护眼。</li>
+            <li>纪录片与剧情片对白多，人声优先的均衡设置更清晰。</li>
+            <li>外接音箱时注意音量起点，避免突然的高动态片段。</li>
+            <li>大屏观看建议保持合适距离，屏幕高度略低于视线更放松。</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>收藏与回看：用片单代替记忆</h3>
+          <p>熊猫66tv 鼓励用收藏代替“记住”。看到感兴趣的节目先加入收藏，之后按主题统一整理。收藏按钮会即时反馈状态，方便确认是否已经加入。对于需要连续观看的节目，建议在收藏的同时记下进度节点，避免下次打开时重新寻找。</p>
+        </article>
+        <article class="card">
+          <h3>内容声明与使用边界</h3>
+          <p>本页面向熊猫66tv 品牌介绍与观看体验说明。页面中的片单与专题为品牌内容示例，用于展示栏目组织方式与交互形态。我们倡导合理安排观看时间，注意用眼休息，儿童观看应在成年人陪伴下进行。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户声音 -->
+  <section id="voices" aria-labelledby="voicesTitle" style="background:#f0f7f4;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Community</span>
+        <h2 id="voicesTitle">用户声音：影迷在熊猫66tv 的真实使用反馈</h2>
+        <p>我们把用户反馈整理成可执行的改进项，并按季度回顾。以下内容节选自已授权的使用反馈整理，用于说明栏目改进方向。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>“片单帮我省下了不少时间”</h3>
+          <p>来自杭州的用户表示，按场景整理的专题让她在午休时间更容易找到二十分钟以内能看完的内容，不用反复浏览列表。她希望后续能增加更多短篇纪录片的专题。</p>
+          <span class="meta">林女士 · 内容策划</span>
+        </article>
+        <article class="card">
+          <h3>“收藏按钮的反馈很直接”</h3>
+          <p>有用户提到，收藏与点赞的即时状态变化让他更容易确认操作是否成功，尤其在移动端单手操作时不容易误触。他建议把相似功能统一放在卡片底部，减少移动。</p>
+          <span class="meta">周先生 · 产品经理</span>
+        </article>
+        <article class="card">
+          <h3>“希望继续做共看专题”</h3>
+          <p>一位家长用户反馈，亲子共看专题里的讨论话题很有帮助，孩子看完之后愿意交流。他建议在专题页加入更明确的适龄提示与集数说明。</p>
+          <span class="meta">陈女士 · 教育从业者</span>
+        </article>
+      </div>
+      <div style="margin-top:1.4rem;">
+        <button class="btn btn-ghost" id="authorBtn" type="button">查看内容编辑说明</button>
+        <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+        <button class="btn btn-ghost" id="copyBtn" type="button">复制页面链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于熊猫66tv 的常见问题</h2>
+        <p>以下问题来自用户较为集中的咨询方向，涵盖内容组织、播放体验与收藏功能。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>熊猫66tv 的片单是如何挑选的？</span><span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>片单以观看场景与主题为线索整理，优先考虑内容的完整度、可看性与节奏适配。每个专题会在页面内标注适用场景与建议观看时长，便于快速判断是否适合当下观看。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>收藏和点赞状态会保存吗？</span><span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>收藏与点赞在页面内即时反馈，状态保存在当前浏览会话中，用于确认操作是否生效。刷新页面后部分状态可能复位，建议配合自己的观看笔记一起使用。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>移动端和电脑端的观看体验一致吗？</span><span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>页面采用响应式布局，移动端优先设计导航与卡片排版，电脑端则强化多列浏览效率。片单筛选与搜索在两端均可使用，操作逻辑保持一致。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>如何反馈播放或内容建议？</span><span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>你可以通过页面提供的分享与反馈入口提交建议，说明设备、网络环境与具体问题现象能帮助我们更快定位。内容建议请尽量描述清楚节目名称与期望改进点。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about" aria-labelledby="aboutTitle" style="background:#eef8f4;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About</span>
+        <h2 id="aboutTitle">关于熊猫66tv：一个更注重观看体验的影视品牌站点</h2>
+        <p>熊猫66tv 把自己定位为“内容组织者”而不是单纯的入口集合。我们希望每一次访问都能少一点犹豫，多一点确定的观看选择。围绕这个目标，站点在内容整理、页面可读性与交互反馈上持续做小步优化。</p>
+      </div>
+      <div class="about-grid">
+        <article class="card">
+          <h3>内容原则</h3>
+          <p>真实表达、清晰标注、克制排版。片单与专题以帮助选择为目标，不使用夸张描述，也不以堆砌标签代替内容说明。页面中的交互元素都有明确的可见状态，让操作结果一目了然。</p>
+          <h3 style="margin-top:1rem;">设计原则</h3>
+          <p>以绿色系为主色，配以温暖橙色点缀，兼顾户外观看与夜间浏览的舒适度。排版采用较大的行距与清晰的标题层级，确保长文内容也能顺畅阅读。</p>
+        </article>
+        <div class="author-box">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70" alt="熊猫66tv内容编辑团队代表肖像，用于编辑说明" loading="lazy" width="200" height="200">
+          <div>
+            <div class="name">熊猫66tv 内容编辑组</div>
+            <p style="font-size:.92rem;color:var(--ink-soft);">由影迷与内容从业者组成的小团队，负责片单整理、专题策划与页面文案维护。我们更关注节目是否适合某个观看场景，而不是简单堆叠热门。对于用户反馈，我们会定期整理成改进清单并在站内说明。</p>
+            <button class="link-btn" id="authorBtn2" type="button">查看更多编辑信息</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>熊猫66tv</h3>
+        <p style="font-size:.9rem;color:#cfe6df;max-width:26em;">专注高清影视内容聚合与观看体验优化的品牌站点。熊猫66tv 高清影视片单持续更新，欢迎常来看看。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#shows">精选片单</a></li>
+          <li><a href="#topics">专题策划</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#shows">剧情与悬疑</a></li>
+          <li><a href="#shows">纪录片推荐</a></li>
+          <li><a href="#shows">亲子共看</a></li>
+          <li><a href="#topics">一周观看节奏</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>体验说明</h3>
+        <ul>
+          <li><a href="#guide">播放环境建议</a></li>
+          <li><a href="#guide">收藏与回看</a></li>
+          <li><a href="#voices">用户反馈</a></li>
+          <li><a href="#about">品牌介绍</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 熊猫66tv 品牌站点 · 内容整理与页面维护由熊猫66tv 编辑组负责</span>
+      <span>合理观看，注意休息</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">内容编辑说明</h3>
+    <p>熊猫66tv 内容编辑组负责片单与专题的整理与维护。我们以观看场景为线索组织内容，页面中展示的片单为品牌内容示例，用于说明栏目结构与交互方式。</p>
+    <p>如果你对栏目组织、专题方向或页面体验有建议，欢迎通过站内反馈入口留言。编辑组会定期汇总意见并调整后续的专题规划。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var span = btn.querySelector('span');
+      if(!pressed){
+        btn.setAttribute('aria-pressed','true');
+        span.textContent = base + 1;
+      } else {
+        btn.setAttribute('aria-pressed','false');
+        span.textContent = base;
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '收藏' : '已收藏';
+      showToast(pressed ? '已取消收藏' : '已加入收藏片单');
+    });
+  });
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#showGrid .show-card'));
+  var currentTag = '全部';
+  var currentQuery = '';
+  var emptyTip = document.getElementById('emptyTip');
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = card.getAttribute('data-title') || '';
+      var tagOk = (currentTag === '全部') || tags.indexOf(currentTag) !== -1;
+      var queryOk = !currentQuery || title.indexOf(currentQuery) !== -1 || tags.indexOf(currentQuery) !== -1;
+      var show = tagOk && queryOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 搜索 */
+  var searchInput = document.getElementById('showSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    currentQuery = searchInput.value.trim();
+    applyFilter();
+    if(currentQuery && emptyTip.hidden === false){
+      showToast('未找到匹配片单');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ currentQuery=''; applyFilter(); }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var panel = q.nextElementSibling;
+      if(!expanded){
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      } else {
+        panel.style.maxHeight = '0px';
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('已提示复制：' + url);
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'熊猫66tv 品牌站点', text:'熊猫66tv 高清影视片单与专题策划', url:window.location.href}).catch(function(){});
+    } else {
+      showToast('可复制页面链接后分享给朋友');
+    }
+  });
+
+  /* 编辑信息弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  function openModal(){ modalMask.classList.add('show'); }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  document.getElementById('authorBtn').addEventListener('click', openModal);
+  document.getElementById('authorBtn2').addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "熊猫66tv",
+  "alternateName": "熊猫66tv高清影视",
+  "url": "https://www.xiongmao66tv.com/",
+  "description": "熊猫66tv品牌官方网站，专注高清影视内容聚合与在线观看体验，提供精选片单、专题策划与观看指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "熊猫66tv",
+    "url": "https://www.xiongmao66tv.com/",
+    "logo": "https://www.xiongmao66tv.com/logo.png"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.xiongmao66tv.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
